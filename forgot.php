@@ -54,7 +54,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
                 $mail->isHTML(true);
                 $mail->Subject = 'Restablece tu contraseña';
-                $reset_link = "http://localhost/login/reset.php?token=$token";
+                $reset_link = "https://login-1-k6zb.onrender.com/reset.php?token=$token";
                 $mail->Body = "Haz clic en este enlace para restablecer tu contraseña:<br>
                                <a href='$reset_link'>$reset_link</a><br><br>
                                Este enlace expirará en 1 hora.";
